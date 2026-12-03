@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# 转换产物不要提交
+*-renovated26.3.zip
+*-renovated26.3/
+_test-*/
+_test-*.zip
