@@ -4,5 +4,7 @@ __pycache__/
 # 转换产物不要提交
 *-renovated26.3.zip
 *-renovated26.3/
+*-fabric1211.zip
+*-fabric1211/
 _test-*/
 _test-*.zip
